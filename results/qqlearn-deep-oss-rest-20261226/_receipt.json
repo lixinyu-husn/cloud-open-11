@@ -1,0 +1,28 @@
+{
+  "id": "qqlearn-deep-oss-rest-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:57:36+00:00",
+  "finished_at": "2026-12-26T02:57:43+00:00",
+  "duration_sec": 6.76,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "deep_oss_rest.json",
+      "bytes": 71840
+    },
+    {
+      "path": "deep_oss_rest.py",
+      "bytes": 4252
+    }
+  ],
+  "stdout_tail": "DEEP hlwtl/qqgj\nDEEP hlwtl/ubiquitous-couscous\nDEEP hlwtl/qqcytq\nDEEP 596008520/QQAutoExec\nDEEP caspartse/QQ-Groups-Spider\nDEEP xZhongjie/astrbot_plugin_group_join_audit\nDEEP Hxjjxg/qq_group_join\nDEEP Hxjjxg/qq_group_join_extension\nDEEP zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite\nDEEP keaikeai1234567/qq-group-join-leave-manager\nDEEP LinYiOWO/QQ_group_join\nDONE /home/runner/work/cloud-open-11/cloud-open-11/results/qqlearn-deep-oss-rest-20261226/deep_oss_rest.json 71840\n",
+  "exit_code": 0
+}

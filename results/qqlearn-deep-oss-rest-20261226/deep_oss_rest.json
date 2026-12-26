@@ -1,0 +1,1085 @@
+[
+ {
+  "repo": "hlwtl/qqgj",
+  "url": "https://github.com/hlwtl/qqgj",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 2,
+  "tree": [
+   "README.md",
+   "简介"
+  ],
+  "readme_texts": {
+   "README.md": "QQ综合工具箱 集合了几十项 功能 基本把所需功能集合为了一体，历时2年开发完善完成，现已全面成熟\n功能介绍链接https://flowus.cn/share/6cb0783a-e959-4374-a56a-09c0c1ce15a2\n自动同意群/好友等功能\n群发功能\n好友/群操作功能\n触发关键词回复功能\n同步转发功能\n监控新人进/退群功能 可设置自动发邮件\n群员增减提示功能\n自动聊天养号功能\n点赞等杂项功能\n导出群/好友/进群成员等功能\n批量加群/加好友功能\n自动换群功能\n群引流功能\n激活码进群功能\n群a拉至群b换群功能\n图片加水印，群成员有效期提醒等等几十项功能最新qq群成员提取，支持非管理员提取群成员，导出桌面文本/邮箱。特惠价，无时长限制，一直用/包更新对于QQ营销的人来说，在这里一款软件可以实现自动获客的作用\n功能概述\n\n监控对象：软件可以监控新进群的成员，和退群成员；\n\n自动发邮件：给进群或退群成员发送营销电子邮件（需自己导入发件箱，配置方法看这里。GM软件自带邮箱地址有效性验证功能。）；\n\n自动加人：可调用普通QQ、TIM、企点、企业QQ自动添加GM监控到的新成员为好友（此功能不能解除QQ的加人限制）；\n\n提取：提取指定时间段入群的群成员（此功能极为强大，善用！），或提取群内所有成员；\n\n越权：即使你不是群管理员，软件同样可以给监控到新成员，霸气越权；\n\n实时：新成员入群后，立刻被检测出来；\n\n共存：开启本软件的时候，PC版QQ和手机版QQ也可以在线，互不干扰；\n\n多账号：可同时监控多个QQ号的多个群，数量无限制；\n\n全网独家：本软件不是使用协议登录QQ，而是采用注入QQ进程并监听群成员行为的技术。采用此技术后，不仅用户操作方便，也不会存在QQ号被封的风险，全网独家技术；\n\n其它功能：弹窗提醒、弹窗置顶、声音提醒、提取QQ好友、QQ号转邮箱、实时保存监控到的群成员、只监控部分群、新成员导出为csv表格、仅导出QQ号为txt等。<img width=\"460\" alt=\"IMG_2939\" src=\"https://github.com/user-attachments/assets/4d780802-e6fa-4f4e-a9d0-4c79ae12348b\">\n![IMG_2937](https://github.com/user-attachments/assets/5e8cadb3-84a3-4fc2-ac7e-589a67517d71)\n![IMG_1723246950](https://github.com/user-attachments/assets/10fb163c-2890-4afb-9f5c-f143f3ac7200)\n![IMG_2752](https://github.com/user-attachments/assets/5cb2e630-610a-420f-9740-b67de38e6f82)\n![IMG_2750](https://github.com/user-attachments/assets/a5e11ef3-cacb-4b70-8ba1-bd739266a2c1)\n![IMG_2748](https://github.com/user-attachments/assets/c8f66cd5-1573-41eb-84f0-9c8c4feda83c)\n![IMG_1722473428](https://github.com/user-attachments/assets/7eaa18db-f1b7-4f0a-9251-fba621894549)\n![IMG_2752](https://github.com/user-attachments/assets/6fe997a2-55f5-468c-9c04-48d4131e2e20)\n![IMG_2748](https://github.com/user-attachments/assets/e73d1656-237b-4680-94c4-1d6b40e224e1)\n![IMG_2061](https://github.com/user-attachments/assets/5c2f09a1-e329-4bb1-aa06-89b751f8ab63)\n![IMG_2059](https://github.com/user-attachments/assets/264d9d72-702b-4c12-af7e-0e6bc6c4d9e4)\n<img width=\"960\" alt=\"IMG_2081\" src=\"https://github.com/user-attachments/assets/a06a0217-0556-453e-9be3-e0182260c168\">\n"
+  },
+  "snippets": [
+   {
+    "path": "简介",
+    "design_lines": [
+     "2.可采集入群验证方式（免验证入群、输入验证信息、回答问题）；",
+     "6.导出QQ群信息：群名称、验证方式、群号码、群主QQ号、群管理员QQ号、当前人数、最大人数、地区、分类、标签、简介、QQ群创建时间"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "hlwtl/ubiquitous-couscous",
+  "url": "https://github.com/hlwtl/ubiquitous-couscous",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 1,
+  "tree": [
+   "README.md"
+  ],
+  "readme_texts": {
+   "README.md": "QQ综合引流。软件在MYQQ最新版框架上运行，内置框架，所有功能均已更新到最新2024年\n\n详细功能如下：\n\n1.多线程多账号软件内登录QQ，实时关注账号使用情况，显示登录在框架上的QQ，可一键刷新， 可一键刷新正在使用QQ的好友和群列表，列表右击可以切换QQ\n\n2.监控监听和同意好用功能,可全选已加QQ群进行监控也可自定义选择群监控,可设置自动同意新好友的申请,同意好友后自动设置时间间隔和内容发消息,群设置进群后自动同意进群（需管理员权限），自动发送欢迎消息，自动私聊新进群好友\n\n3.群发群、群发好友、群发群成员,好友列表可勾选要群发的对象，后面一键导入群发，支持全选、反选, 支持群发群，可自定义全选，反选,支持群发群成员，可在不加好友的情况下，导出群成员，进行群发,支持消息间隔群发，定制群发，循环次数群发，防封号\n\n4.关键词监控群自动回复，可设置多个出发关键词，设置回复内容，所有群监控，群成员出发关键词自动回复设置的内容，可设置间隔时间和延时发送\n\n5.群消息转发，可以在群成员在群消息发送后进行转发\n\n6.自动加人，导入需要加的QQ号，设置时间，数量等，批量加好友\n\n7.拉人进群功能暂不可用，可批量邀请群成员或好友进群。设置他人群号和要拉的群号，进行拉人\n\n8.采集QQ群，可设置关键词，批量采集QQ群\n\n9.自动加群，导入需要加的群，设置时间间隔等等参数后，一键批量加群。也可批量退禁言群\n\n10.监控新人进群发邮件。设置好需要监控的群，只要有新人进群，设置内容，自动发送邮件\n\n11.监控新人进群加好友，监控的群，有新人进群后，自动添加对方为好友\n\n12.自动加群成员，选则群，提取群成员后，设置间隔时间等参数，自动加对方为好友\n\n13.邮件批量发送![IMG_5611](https://github.com/user-attachments/assets/4e7d7352-bd91-471c-a9e3-2e6c03daf353)\n![IMG_5612](https://github.com/user-attachments/assets/d71db894-3f03-4a18-8145-f5a1801e5797)\n![IMG_5613](https://github.com/user-attachments/assets/1ebd54ee-441b-41a1-a134-eb44c759b5fb)\n![IMG_5614](https://github.com/user-attachments/assets/6d1283af-5398-488e-a092-6cd891dbdb71)\n![IMG_5616](https://github.com/user-attachments/assets/5792eb7e-7441-42b2-8335-35e1c4714680)\n![IMG_5615](https://github.com/user-attachments/assets/bfd4acc3-1b25-4b5e-9e6f-d16acf7e7ab4)\n![IMG_5617](https://github.com/user-attachments/assets/d4787ff3-0a67-4e89-a1b4-8519f017c239)\n![IMG_5618](https://github.com/user-attachments/assets/38a68927-f93d-4633-bcd8-5e79ec2b0ff7)\n![IMG_5619](https://github.com/user-attachments/assets/f7f8a1fc-9adb-4b7b-b71f-d66961324c7e)\n![IMG_5620](https://github.com/user-attachments/assets/aa01a7ec-8b5a-4e13-9e9d-e95372e8f76f)\n![IMG_5621](https://github.com/user-attachments/assets/c403ca81-0e55-4716-bd72-cb2acb417629)\n"
+  },
+  "snippets": [],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "hlwtl/qqcytq",
+  "url": "https://github.com/hlwtl/qqcytq",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 2,
+  "tree": [
+   "README.md",
+   "介绍"
+  ],
+  "readme_texts": {
+   "README.md": "微信:Nice66a\n\n功能：新增在功能标签页上右击，可翻页功能\n\n\n1.自动功能：\n\n\n  1.1 自动同意好友请求，同意后可自动发文本、图片、语音、闪照，并统计同意好友请求数量\n\n  \n  1.2 自动同意进群请求，并统计通过请求数量\n  \n  1.3 自动同意别人邀请你进群，并统计进群数量\n  \n  1.4 软件到期提醒，可以自定义软件到期前几天发提醒消息给主人QQ\n  \n  1.5 新增同意好友请求后拉对方进群\n  \n  1.6 新增“在线心跳”功能，用于检测QQ是否掉线或异常等情况，在指定时间给心跳指定QQ发送心跳文本\n\n  \n\n\n  \n2.群发功能：\n\n\n  2.1 可以群发文本、图片、语音、闪照、卡片(json)，支持插入变量（昵称、备注、日期、时间、表情），群发可自定义间隔时间，可以自定义群发多少人数等待多少分钟等\n  \n  \n  2.2 可以立即群发，可以定时群发，可以循环群发\n \n  \n  2.3 可以发好友、群、群成员，发群如果是群主或管理员的支持 @全体成员\n \n  \n  2.4 新增可以将文本转为图片发送功能\n  \n  \n  2.5 群发功能重写，支持添加多个群发任务，轮流执行，可多号多任务执行\n\n\n\n  \n3.好友/群操作\n \n  \n  3.1 批量开启/关闭全员禁言，需要是管理员或群主\n \n  \n  3.2 批量设置群成员名片，支持引入变量（[昵称]-[性别]-[年龄]-[地区]）\n  \n  \n  3.3 批量修改群资料(群名可以加序号，群介绍)\n \n  \n  3.4 批量退出群聊，批量删除好友，批量踢出群成员（支持拒绝再次加群）\n  \n  \n  3.5 新增批量拉人进群功能，可以一次拉多个好友进群\n \n  \n  3.6 新增可以设置自动修改进群成员群名片\n\n\n\n  \n4.护群功能\n  \n  \n  4.1 一键开关护群，支持批量读入需要护群的群号\n  \n  \n  4.2 支持白名单（在白名单的不受护群规则限制），支持黑名单（在黑名单的不管发的什么内容都触发护群规则）\n \n  \n  4.3 自动撤回违规内容\n  \n  \n  4.4 护群关键词，一行一个，支持多个关键词\n  \n  \n  4.5 护群规则15种，自己软件上看，这里就不列举了\n \n  \n  4.6 可设置主人QQ远程管理Q群，群内用主人QQ发“主人菜单”，或者私聊机器人发“主人菜单”即可获取远程功能\n \n  \n  4.7 新增“禁止黑名单用户进群”功能\n\n  \n\n\n5.关键词回复\n  \n  \n  5.1 支持话术分类，可设置多套回复话术\n \n  \n  5.2 支持自动切换话术（陪聊行业专用）\n \n  \n  5.3 回复内容和类型支持批量修改\n  \n  \n  5.4 回复内容支持导入导出\n \n  \n  5.5 支持白名单，在白名单的群或好友不回复\n  \n  \n  5.6 好友和群关键词回复分开设置，并支持精准匹配或者模糊匹配\n  \n  \n  5.7 新增支持文字转为图片发送，发送内容新增图片、闪照、语音、文件\n\n  \n  5.8 新增一个关键词可以对应多条回复内容，以“|”分割，软件随机取回复内容\n  \n  \n  5.9 新增可以引入变量，如[时间]、[表情]、[随机汉字]、[随机字母]\n \n  \n  5.10 新增可以回复json卡片引流\n \n  \n  5.11 新增一键批量修改选中的群发内容\n\n\n\n  \n6.同步转发\n\n\n  6.1 支持好友消息转发到好友或群，支持显示消息来源\n \n  \n  6.2 支持群消息转发到好友或群，支持显示消息来源\n \n  \n  6.3 支持群成员消息转发到好友或群，支持显示消息来源\n \n  \n  6.4 支持所有好友消息转发到好友或群，支持显示消息来源\n  \n  \n  6.5 支持所有群消息转发到好友或群，支持显示消息来源\n \n  \n  6.6 转发到的目标可以设置多个\n\n  \n  6.7 支持不转发指定关键词\n \n  \n  6.8 支持生成日志，可以设置多个转发任务\n  \n  \n  6.9 新增支持多个号同时添加转发任务\n\n  \n\n7.监控新人进群\n  \n  \n  7.1 支持监控指定群或监控所有群\n  \n  \n  7.2 自动统计监控到的信息（时间、群号、群名称、新人QQ、进群类型）\n  \n  \n  7.3 支持群发监控到的群成员（对方退群或群内设置不允许私聊群成员的会发送失败）\n \n  \n  7.4 支持自动私聊新成员（刚监控到就私聊，群内设置不允许私聊群成员的会发送失败）\n  \n  \n  7.5 支持设置多条私聊群成员的内容，软件随机取\n  \n  \n  7.6 新增监控新人发邮件，支持添加多个发件箱\n\n\n\n\n8.群员增减提示\n  \n  \n 8.1 支持监控指定群或监控所有群\n \n  \n  8.2 新人进群欢迎，可@新人 \n \n  \n  8.3 可以不同群设置不同欢迎语模版\n\n  \n  8.4 群成员自己退出提示\n \n  8.5 群成员被踢提示\n \n  \n  8.6 新增欢迎新人可以发图片\n \n  \n  8.7 新增新人进群禁言，群成员拉几个人后解禁\n\n\n\n9.自动聊天养号养群（大更新）\n \n  \n  9.1 五个机器人接口，可随意切换\n \n  \n  9.2 支持好友自动聊天，群内自动聊天（可设置群内@机器人才回复，可设置回复时@对方）\n  \n  \n  9.3 支持不发指定好友或群\n  \n  \n  9.4 支持只发指定好友或群\n  \n  \n  9.5 支持远程控制软件，软件上设置主人QQ，用主人QQ在给机器人发送“主人菜单”即可获取远程功能\n \n  \n  9.6 群成员或者好友可以发送“功能菜单”获取对应机器人功能介绍\n\n  \n  9.7 【红枫林机器人】功能：二维码生成、精神小伙语录、看竖版美图、看横版美图、看网图接口(1-12)、舔狗日记、土味情话、网易云热评、心灵毒鸡汤、一言、情话污话、随机诗词、上传图片到图床、网址缩短、万能翻译、二维码解码\n \n  \n  9.8 【青云客机器人】功能：聊天、歌词、天气、翻译、IP查询、笑话 、计算、手机号归属地查询、成语查询、五笔/拼音查询等\n \n  \n  9.9 【茉莉机器人】功能：聊天、天气、查IP、查QQ、查身份证、查手机号、成语接龙、笑话、解签\n \n  \n  9.10【Smile机器人】功能：聊天\n  \n  \n  9.11【智娃机器人】功能：聊天好用、天气、问答、百科、时间、日期、中英互译、诗词、计算、笑话、故事等\n \n  \n  \n  9.12 “主人菜单”新增“登录X号QQ”，用于远程登录掉线的QQ\n\n\n10.杂项操作\n \n  \n  10.1 好友批量点赞，最多一个好友可点赞50次\n  \n  \n  10.2 整点报时，可在设置的时间给好友和群发送指定内容\n \n  \n  10.3 新增点赞失败50次停止点赞\n\n\n\n11.导出\n  \n  \n  11.1 支持导出好友、群、群成员、监控到新进群的人\n  \n  \n  11.2 支持导出表格或txt，可选导出所有或只导出勾选中的（txt支持，表格不支持只导出勾选中的）\n\n\n\n\n12.批量加群\n  \n  \n  12.1 支持批量导入群号，自动记录添加位置，下次打开软件接着加\n  \n  \n  12.2 支持添加多条验证消息，勾选中的验证消息有效\n  \n  \n  12.3 支持自定义加群间隔\n \n  \n  12.4 支持加多少个后停止任务\n \n  \n  12.5 支持加多少个后等待多少分钟再加\n  \n  \n  12.6 新增进群后立即群发广告\n\n\n\n13.批量加人\n  \n  \n  13.1 支持导入外部QQ、群成员、监控到的群新人来加\n  \n  \n  13.2 支持多条验证消息，软件随机读取\n  \n  \n  13.3 支持每加多少个好友换号\n  \n  \n  13.4 支持循环加好友，循环多少次后停止任务\n  \n  \n  13.5 支持自定义加好友间隔，等待时间等\n\n\n14.自动换群\n\n  \n  14.1 自动换群功能，好友拉你进一个群，自动拉对方进一个群\n  \n  \n  14.2 关键词拉群，好友消息触发关键词后，自动拉他进一个群或者多个群\n\n\n\n15.群引流\n  \n  \n  \n  15.1 群投票引流，可批量在勾选的群中发起投票，投票内容选项等打自己广告\n \n  \n  15.2 群签到引流，可批量在勾选的群中签到，签到内容等可以大自己广告\n  \n  \n  15.3 卡片引流在群发里设置\n\n\n\n\n16.激活码进群\n \n  \n  16.1 可以开启新人进群验证，新群成员自动@他并提示让他发指定激活码到群内激活，多少分钟内不激活的自动踢出群\n  \n  \n  16.2 激活码可以用主人QQ给机器人QQ发送“主人菜单”获取使用方法\n  \n  \n  \n  16.3 新人进群自动改名片\n \n  \n  16.3 新增“进群前验证”验证进群时的验证消息，正确才进群！错误时可自定义验证码错误时错误提示文本\n\n\n\n17.群A成员拉到群B\n \n  \n  17.1 读入群A群成员，可以在群成员列表自定义勾选，只读入勾选的\n \n  \n  17.2 读入要拉的群，B群\n \n  \n  \n  17.3 可以直接拉A群的群成员到B群，有限制，部分群不能拉\n\n\n18.转发图加水印\n \n  \n  18.1 同步转发图片时可以自动加水印，水印可以多个，字体、颜色、旋转角度、位置等可以自己设置\n\n\n\n\n19.监控群员有效期\n \n  \n  19.1 可监控多个号多个群，设置允许在群多长时间\n\n  \n  19.2 可设置到期提醒+踢出，可自定义提前几天提醒，自定义提示语，自定义检测周期\n  \n  \n  19.3 可手动增减可在群时间\n\n\n\n20.采集消息手机号\n \n  \n  \n  20.1 可监控多个群的消息，取出消息中的手机号，并记录手机号+来源群号+来源群成员+消息内容\n\n\n21.调试：\n\n此功能主要用于开发软件时调试用\n \n  \n  1.新增“获取cookie”按钮，可点击获取cookie后粘贴到软件\n  ![IMG_2334](https://github.com/user-attachments/assets/b1e79b18-a30c-4761-8f5e-39d2905368e8)\n"
+  },
+  "snippets": [
+   {
+    "path": "介绍",
+    "design_lines": [],
+    "urls": [
+     "https://b23.tv/J5ds1nk"
+    ]
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "596008520/QQAutoExec",
+  "url": "https://github.com/596008520/QQAutoExec",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 16,
+  "tree": [
+   "README.md",
+   "__pycache__/config.cpython-37.pyc",
+   "config.py",
+   "jionQQGroupTask.py",
+   "log.txt",
+   "public/__pycache__/allPublic.cpython-37.pyc",
+   "public/__pycache__/keybordAndMouse.cpython-37.pyc",
+   "public/__pycache__/qqGroupMsg.cpython-37.pyc",
+   "public/__pycache__/qqJoinGroup.cpython-37.pyc",
+   "public/__pycache__/qqPublic.cpython-37.pyc",
+   "public/allPublic.py",
+   "public/keybordAndMouse.py",
+   "public/qqGroupMsg.py",
+   "public/qqJoinGroup.py",
+   "public/qqPublic.py",
+   "sendQQGroupMsgTask.py"
+  ],
+  "readme_texts": {
+   "README.md": "# QQAutoExec-基于python\nwindows上QQ自动轮发消息，自动加群等\n\n# 介绍\n在windows系统上，自动给QQ好友，QQ群，发送消息，自动加群\n\n# 启动命令\n+ `python ./sendQQGroupMsgTask.py` 群发消息\n+ `python ./jionQQGroupTask.py` 自动加群\n\n# 部分真实执行日志\n```\n2019-06-19 14:53:01 21 青白江网约拼车群 我肥来啦~~\n\n2019-06-19 14:53:11 22 石岩附近交友群 我肥来啦~~\n\n2019-06-19 14:53:21 23 无锡市中心酒吧群 我肥来啦~~\n\n2019-06-19 14:53:31 24 小姐姐姐 我肥来啦~~\n\n2019-06-19 14:53:40 25 心爱心理杭州情感婚姻 我肥来啦~~\n\n2019-06-19 14:53:50 26 郑州单身相亲大河群 我肥来啦~~\n\n```\n\n# 群发消息-功能详细说明\n+ 可以设置多个QQ号码，自动切换登录的QQ账号\n+ 群发，发好友，可以设置时间间隔\n+ 可以设置多个消息，发送完毕后，安装设定的时间，发送下一个消息\n\n\n# 自动加群-功能详细说明\n+ 可以设置多个QQ号码，自动切换登录的QQ账号\n+ 可以设置多个要加的群的关键字\n+ 可以设置要加的群的地区\n\n# 运行环境\n+ windows上需要安装python\n\n# 支持二次开发\n+ 部分文件因为涉及技术核心，已被作者删除，请见谅\n\n# 作者QQ：1342088190\n\n\n\n"
+  },
+  "snippets": [
+   {
+    "path": "jionQQGroupTask.py",
+    "design_lines": [
+     "# QQ群批量加群",
+     "import public.qqJoinGroup as qqJoinGroup",
+     "import public.qqGroupMsg as qqGroupMsg",
+     "# python e:\\winAutoPython\\myprogect\\jionQQGroupTask.py",
+     "'qqGroupKeywords':['90后相亲','90后交友'], #搜群关键词",
+     "'validaInfo':'找人聊天啊' # 加群验证信息",
+     "# 关键词循环间隔秒数--关键词一天只执行一个，这样才可以保证下面的账号循环时，每个账号每天只会登录一次，并加10个以内的QQ",
+     "# 账号循环间隔秒数",
+     "# 加群时换行总数量",
+     "# 只加哪几行的QQ群不加，加群数量=元素个数*3，建议不要超过4个元素",
+     "# 单个QQ加群间隔秒数",
+     "# 3个QQ加群时间间隔秒数",
+     "qqGroupKeywords = allList.get('qqGroupKeywords')",
+     "for qqGroupKeyword in qqGroupKeywords:"
+    ],
+    "urls": []
+   },
+   {
+    "path": "log.txt",
+    "design_lines": [
+     "﻿2019-06-13 15:24:41 即将登录QQ:486548267",
+     "2019-06-13 15:26:03 即将登录QQ:486548267",
+     "2019-06-13 15:27:22 即将登录QQ:486548267",
+     "2019-06-13 15:28:36 即将登录QQ:486548267",
+     "2019-06-13 15:30:14 即将登录QQ:486548267",
+     "2019-06-13 15:31:43 即将登录QQ:486548267",
+     "2019-06-13 15:32:40 即将登录QQ:486548267",
+     "2019-06-13 15:42:55 即将登录QQ:486548267",
+     "2019-06-13 15:46:45 即将登录QQ:486548267",
+     "2019-06-13 15:48:01 即将登录QQ:486548267",
+     "2019-06-13 15:49:36 即将登录QQ:486548267",
+     "2019-06-13 15:52:34 即将登录QQ:486548267",
+     "2019-06-13 15:53:34 即将登录QQ:486548267",
+     "2019-06-13 15:55:28 即将登录QQ:486548267"
+    ],
+    "urls": []
+   },
+   {
+    "path": "sendQQGroupMsgTask.py",
+    "design_lines": [
+     "import public.qqJoinGroup as qqJoinGroup",
+     "import public.qqGroupMsg as qqGroupMsg",
+     "# python D:\\winAutoPython\\myprogect\\sendQQGroupMsgTask.py",
+     "groupMsgs = ('晚餐吃太饱了总么办','555...', '嘻','玩全民K歌')",
+     "for msg in groupMsgs:",
+     "# 登录",
+     "log = '成功登录QQ:'+str(qq)",
+     "# 登录QQ后 休眠1-5分钟",
+     "qqGroupMsg.send(msg);"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "caspartse/QQ-Groups-Spider",
+  "url": "https://github.com/caspartse/QQ-Groups-Spider",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 690,
+  "tree": [
+   "LICENSE",
+   "README.md",
+   "app.py",
+   "old_versions/0.2.0.tar.gz",
+   "screenshots/screenshot_01.png",
+   "screenshots/screenshot_02.png",
+   "static/css/font-awesome-4.7.0/HELP-US-OUT.txt",
+   "static/css/font-awesome-4.7.0/css/font-awesome.css",
+   "static/css/font-awesome-4.7.0/css/font-awesome.min.css",
+   "static/css/font-awesome-4.7.0/fonts/FontAwesome.otf",
+   "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.eot",
+   "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.svg",
+   "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.ttf",
+   "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff",
+   "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff2",
+   "static/css/font-awesome-4.7.0/less/animated.less",
+   "static/css/font-awesome-4.7.0/less/bordered-pulled.less",
+   "static/css/font-awesome-4.7.0/less/core.less",
+   "static/css/font-awesome-4.7.0/less/fixed-width.less",
+   "static/css/font-awesome-4.7.0/less/font-awesome.less",
+   "static/css/font-awesome-4.7.0/less/icons.less",
+   "static/css/font-awesome-4.7.0/less/larger.less",
+   "static/css/font-awesome-4.7.0/less/list.less",
+   "static/css/font-awesome-4.7.0/less/mixins.less",
+   "static/css/font-awesome-4.7.0/less/path.less",
+   "static/css/font-awesome-4.7.0/less/rotated-flipped.less",
+   "static/css/font-awesome-4.7.0/less/screen-reader.less",
+   "static/css/font-awesome-4.7.0/less/stacked.less",
+   "static/css/font-awesome-4.7.0/less/variables.less",
+   "static/css/font-awesome-4.7.0/scss/_animated.scss",
+   "static/css/font-awesome-4.7.0/scss/_bordered-pulled.scss",
+   "static/css/font-awesome-4.7.0/scss/_core.scss",
+   "static/css/font-awesome-4.7.0/scss/_fixed-width.scss",
+   "static/css/font-awesome-4.7.0/scss/_icons.scss",
+   "static/css/font-awesome-4.7.0/scss/_larger.scss",
+   "static/css/font-awesome-4.7.0/scss/_list.scss",
+   "static/css/font-awesome-4.7.0/scss/_mixins.scss",
+   "static/css/font-awesome-4.7.0/scss/_path.scss",
+   "static/css/font-awesome-4.7.0/scss/_rotated-flipped.scss",
+   "static/css/font-awesome-4.7.0/scss/_screen-reader.scss",
+   "static/css/font-awesome-4.7.0/scss/_stacked.scss",
+   "static/css/font-awesome-4.7.0/scss/_variables.scss",
+   "static/css/font-awesome-4.7.0/scss/font-awesome.scss",
+   "static/favicon.ico",
+   "static/img/ajax-loader.gif",
+   "static/img/forkme_right_green_007200.png",
+   "static/img/progress.gif",
+   "static/js/jquery.min.js",
+   "vendor/__init__.py",
+   "vendor/bottle.py",
+   "vendor/bottle.pyc",
+   "vendor/certifi/__init__.py",
+   "vendor/certifi/__init__.pyc",
+   "vendor/certifi/__main__.py",
+   "vendor/certifi/__main__.pyc",
+   "vendor/certifi/cacert.pem",
+   "vendor/certifi/core.py",
+   "vendor/certifi/core.pyc",
+   "vendor/certifi/old_root.pem",
+   "vendor/certifi/weak.pem",
+   "vendor/chardet/__init__.py",
+   "vendor/chardet/__init__.pyc",
+   "vendor/chardet/big5freq.py",
+   "vendor/chardet/big5freq.pyc",
+   "vendor/chardet/big5prober.py",
+   "vendor/chardet/big5prober.pyc",
+   "vendor/chardet/chardistribution.py",
+   "vendor/chardet/chardistribution.pyc",
+   "vendor/chardet/charsetgroupprober.py",
+   "vendor/chardet/charsetgroupprober.pyc",
+   "vendor/chardet/charsetprober.py",
+   "vendor/chardet/charsetprober.pyc",
+   "vendor/chardet/cli/__init__.py",
+   "vendor/chardet/cli/__init__.pyc",
+   "vendor/chardet/cli/chardetect.py",
+   "vendor/chardet/cli/chardetect.pyc",
+   "vendor/chardet/codingstatemachine.py",
+   "vendor/chardet/codingstatemachine.pyc",
+   "vendor/chardet/compat.py",
+   "vendor/chardet/compat.pyc",
+   "vendor/chardet/cp949prober.py",
+   "vendor/chardet/cp949prober.pyc",
+   "vendor/chardet/enums.py",
+   "vendor/chardet/enums.pyc",
+   "vendor/chardet/escprober.py",
+   "vendor/chardet/escprober.pyc",
+   "vendor/chardet/escsm.py",
+   "vendor/chardet/escsm.pyc",
+   "vendor/chardet/eucjpprober.py",
+   "vendor/chardet/eucjpprober.pyc",
+   "vendor/chardet/euckrfreq.py",
+   "vendor/chardet/euckrfreq.pyc",
+   "vendor/chardet/euckrprober.py",
+   "vendor/chardet/euckrprober.pyc",
+   "vendor/chardet/euctwfreq.py",
+   "vendor/chardet/euctwfreq.pyc",
+   "vendor/chardet/euctwprober.py",
+   "vendor/chardet/euctwprober.pyc",
+   "vendor/chardet/gb2312freq.py",
+   "vendor/chardet/gb2312freq.pyc"
+  ],
+  "readme_texts": {
+   "README.md": "# QQ-Groups-Spider (v0.3.0)\n\nQQ Groups Spider（QQ 群爬虫）\n\n批量抓取 QQ 群信息，包括群名称、群号、群人数、群主、地域、分类、标签、群简介等内容，返回 XLS / CSV / JSON 结果文件。\n\n\n## 代码说明\n\n### 测试环境\n\n* BunsenLabs GNU/Linux 8.9 (Hydrogen)\n* Windows XP Service Pack 3 (on VirtualBox)\n* Python (2.7)\n\n### 第三方库支持\n\n* [bottle](http://bottlepy.org/)\n* [requests](http://python-requests.org)\n* [simplejson](https://github.com/simplejson/simplejson)\n* [pyexcel-xls](https://github.com/pyexcel/pyexcel-xls)\n* [unicodecsv](https://github.com/jdunck/python-unicodecsv)\n\n### 本地运行\n\n``` $ python app.py```\n\n### SAE 上运行\n\n按照 [https://www.sinacloud.com/doc/sae/python/tutorial.html#bottle](https://www.sinacloud.com/doc/sae/python/tutorial.html#bottle) 说明配置即可。\n\n\n## Demo\n\n### 在线演示\n\n[http://kagent.applinzi.com/qqun](http://kagent.applinzi.com/qqun)\n\n### 截图示例\n\n![](https://raw.githubusercontent.com/caspartse/QQ-Groups-Spider/master/screenshots/screenshot_01.png)\n\n![](https://raw.githubusercontent.com/caspartse/QQ-Groups-Spider/master/screenshots/screenshot_02.png)\n\n\n## 致谢\n\n@小木哥1\n\n\n## 更新日志\n\n* 2017-12-31  v0.3.0 支持多个关键词（返回 zip 压缩包）；页面优化；（暂时）移除 XlsxWriter 模块。\n* 2017-07-27  v0.2.0 更换新接口；优化模板页面；增加群上限、地域、分类、标签等字段；新增导出 JSON 格式。\n* 2016-02-19  v0.1.2 更新二维码验证参数。\n* 2016-08-19  v0.1.1 改善代码逻辑；加入 XlsxWriter 模块；增加本地运行支持。\n* 2016-07-23  v0.1.0 初始化。\n"
+  },
+  "snippets": [
+   {
+    "path": "app.py",
+    "design_lines": [
+     "sys.path.insert(0, os.path.join(app_root, 'vendor'))",
+     "class QQGroups(object):",
+     "\"\"\"QQ Groups Spider\"\"\"",
+     "super(QQGroups, self).__init__()",
+     "self.js_ver = re.search(pattern, resp.content).group(1)",
+     "login_sig = self.sess.cookies.get_dict().get('pt_login_sig', '')",
+     "qrsig = self.sess.cookies.get_dict().get('qrsig', '')",
+     "'ptqrtoken': self.genqrtoken(qrsig),",
+     "elif '登录成功' in result:",
+     "skey = self.sess.cookies.get_dict().get('skey', '')",
+     "groups = [(u'群名称', u'群号', u'群人数', u'群上限',",
+     "url = 'http://qun.qq.com/cgi-bin/group_search/pc_group_search'",
+     "gList = result['group_list']",
+     "qaddr = ' '.join(g['qaddr'])"
+    ],
+    "urls": [
+     "http://find.qq.com/index.html?version=1&im_version=5533&width=910&height=610&search_target=0",
+     "http://ptlogin2.qq.com/ptqrlogin",
+     "http://ptlogin2.qq.com/ptqrshow",
+     "http://qun.qq.com/cgi-bin/group_search/pc_group_search",
+     "http://ui.ptlogin2.qq.com/cgi-bin/login",
+     "https://bottlepy.org/docs/dev/deployment.html#switching-the-server-backend"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/HELP-US-OUT.txt",
+    "design_lines": [],
+    "urls": [
+     "https://fortawesome.com"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/css/font-awesome.css",
+    "design_lines": [
+     ".fa-group:before,",
+     ".fa-object-group:before {",
+     ".fa-object-ungroup:before {"
+    ],
+    "urls": [
+     "http://fontawesome.io",
+     "http://fontawesome.io/license"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/css/font-awesome.min.css",
+    "design_lines": [
+     "*/@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawes"
+    ],
+    "urls": [
+     "http://fontawesome.io",
+     "http://fontawesome.io/license"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/less/font-awesome.less",
+    "design_lines": [],
+    "urls": [
+     "http://fontawesome.io",
+     "http://fontawesome.io/license"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/less/icons.less",
+    "design_lines": [
+     ".@{fa-css-prefix}-group:before,",
+     ".@{fa-css-prefix}-object-group:before { content: @fa-var-object-group; }",
+     ".@{fa-css-prefix}-object-ungroup:before { content: @fa-var-object-ungroup; }"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/less/mixins.less",
+    "design_lines": [],
+    "urls": [
+     "http://a11yproject.com/posts/how-to-hide-content/",
+     "http://www.w3.org/TR/2013/NOTE-WCAG20-TECHS-20130905/G1"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/less/rotated-flipped.less",
+    "design_lines": [
+     "// Hook for IE8-9"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/less/variables.less",
+    "design_lines": [
+     "@fa-var-group: \"\\f0c0\";",
+     "@fa-var-object-group: \"\\f247\";",
+     "@fa-var-object-ungroup: \"\\f248\";"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/scss/_icons.scss",
+    "design_lines": [
+     ".#{$fa-css-prefix}-group:before,",
+     ".#{$fa-css-prefix}-object-group:before { content: $fa-var-object-group; }",
+     ".#{$fa-css-prefix}-object-ungroup:before { content: $fa-var-object-ungroup; }"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/scss/_mixins.scss",
+    "design_lines": [],
+    "urls": [
+     "http://a11yproject.com/posts/how-to-hide-content/",
+     "http://www.w3.org/TR/2013/NOTE-WCAG20-TECHS-20130905/G1"
+    ]
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/scss/_rotated-flipped.scss",
+    "design_lines": [
+     "// Hook for IE8-9"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/scss/_variables.scss",
+    "design_lines": [
+     "$fa-var-group: \"\\f0c0\";",
+     "$fa-var-object-group: \"\\f247\";",
+     "$fa-var-object-ungroup: \"\\f248\";"
+    ],
+    "urls": []
+   },
+   {
+    "path": "static/css/font-awesome-4.7.0/scss/font-awesome.scss",
+    "design_lines": [],
+    "urls": [
+     "http://fontawesome.io",
+     "http://fontawesome.io/license"
+    ]
+   },
+   {
+    "path": "static/js/jquery.min.js",
+    "design_lines": [
+     "!function(a,b){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=a.document?b(a,!0):function(a){if(!a.document)throw new Error(\"jQuery requires a window with a docum",
+     "a.removeEventListener(\"load\",S),r.ready()}\"complete\"===d.readyState||\"loading\"!==d.readyState&&!d.documentElement.doScroll?a.setTimeout(r.ready):(d.addEventListener(\"DOMContentLoaded\",S),a.addEventLis",
+     "null==d?void 0:d))},attrHooks:{type:{set:function(a,b){if(!o.radioValue&&\"radio\"===b&&B(a,\"input\")){var c=a.value;return a.setAttribute(\"type\",b),c&&(a.value=c),b}}}},removeAttr:function(a,b){var c,d="
+    ],
+    "urls": []
+   },
+   {
+    "path": "vendor/certifi/core.py",
+    "design_lines": [
+     "return os.path.join(f, 'cacert.pem')",
+     "return os.path.join(f, 'weak.pem')"
+    ],
+    "urls": []
+   },
+   {
+    "path": "vendor/certifi/old_root.pem",
+    "design_lines": [],
+    "urls": [
+     "http://www.valicert.com/"
+    ]
+   },
+   {
+    "path": "vendor/chardet/big5freq.py",
+    "design_lines": [],
+    "urls": [
+     "http://www.edu.tw:81/mandr/"
+    ]
+   },
+   {
+    "path": "vendor/chardet/chardistribution.py",
+    "design_lines": [
+     "# return negative answer"
+    ],
+    "urls": [
+     "http://www.mozilla.org/projects/intl/UniversalCharsetDetection.html"
+    ]
+   },
+   {
+    "path": "vendor/chardet/charsetgroupprober.py",
+    "design_lines": [
+     "class CharSetGroupProber(CharSetProber):",
+     "super(CharSetGroupProber, self).__init__(lang_filter=lang_filter)",
+     "super(CharSetGroupProber, self).reset()"
+    ],
+    "urls": []
+   },
+   {
+    "path": "vendor/chardet/codingstatemachine.py",
+    "design_lines": [
+     "A state machine to verify a byte sequence for a particular encoding. For",
+     "sequence. This will to lead to an immediate positive answer for",
+     "negative answer for this encoding. Detector will exclude this"
+    ],
+    "urls": []
+   },
+   {
+    "path": "vendor/chardet/hebrewprober.py",
+    "design_lines": [
+     "# SBCSGroupProber. The two SBCharSetProbers identify that the text is in",
+     "# with the scores of the two SBCharSetProbers to produce a final answer.",
+     "# The SBCSGroupProber is responsible for stripping the original text of HTML",
+     "# The buffer fed to each prober in the SBCS group prober is pure text in",
+     "# Hebrew. Disjointed from the model probers, the results of the HebrewProber",
+     "# When the Group prober receives a positive identification from any prober,",
+     "# model probers scores. The answer is returned in the form of the name of the",
+     "# These probers are owned by the group prober."
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "xZhongjie/astrbot_plugin_group_join_audit",
+  "url": "https://github.com/xZhongjie/astrbot_plugin_group_join_audit",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 8,
+  "tree": [
+   ".gitattributes",
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "_conf_schema.json",
+   "main.py",
+   "metadata.yaml",
+   "requirements.txt"
+  ],
+  "readme_texts": {
+   "README.md": "# 入群审核 · astrbot_plugin_group_join_audit\n\n用 AstrBot 当前聊天模型自动审核 QQ 入群申请。\n\n## 用法\n\n群主 / 管理员在群里依次发送：\n\n```text\n/设置入群审核\n/问题 你最喜欢的一本书是什么？\n/参考答案 小王子        ← 可选，不设置就完全由 LLM 判断\n```\n\n之后有人申请加群时，插件会把申请人的**验证信息**交给 LLM：\n\n- 设置了参考答案：判断验证信息是否和参考答案意思接近（不要求逐字相同）\n- 没有参考答案：根据问题判断回答是否相关、认真、像正常人类申请\n- 自动调用协议端 `set_group_add_request` 同意 / 拒绝\n\n其他指令：\n\n```text\n/入群审核状态      查看当前问题、参考答案、模型\n/关闭入群审核      关闭本群自动审核\n/参考答案 清除     清除参考答案\n/拒绝回复 请正确回答入群问题   设置拒绝时展示给申请人的提示\n/拒绝回复 清除     恢复使用 LLM 给出的拒绝理由\n/入群审核诊断      查看版本、平台、群配置、模型和配置文件路径\n```\n\n拒绝申请时：如果设置了 `/拒绝回复`，就使用这句固定提示；没设置则使用 LLM 给出的理由。\n\n## 安装\n\n```bash\ncd AstrBot/data/plugins\ngit clone https://github.com/xZhongjie/astrbot_plugin_group_join_audit.git\n```\n\n重启 AstrBot，或在 WebUI 重载插件。\n\n## 说明\n\n- 只支持 OneBot v11（aiocqhttp / NapCat / Lagrange）。\n- 机器人必须是群主或管理员，才能自动同意 / 拒绝。\n- 审核结果只写日志，不会在群里刷屏；需要人工复核时直接看 QQ 的入群申请列表。\n- LLM 超时 / 返回格式异常时，插件不会自动同意或拒绝，保留给管理员人工处理。\n- 日志统一带 `[入群审核]` 前缀：启动、收到申请、配置状态、模型调用、协议端调用都会打印，排查时搜这个前缀即可。\n- 配置里的 `provider_id` 可以指定审核用的模型，留空使用当前会话模型；建议选小模型。\n\n## 配置\n\n| 配置项 | 默认值 | 说明 |\n| --- | --- | --- |\n| `provider_id` | 空 | 审核使用的聊天模型，留空用当前会话模型 |\n| `review_timeout` | `30` | LLM 超时秒数 |\n\n## License\n\n[MIT](LICENSE)\n"
+  },
+  "snippets": [
+   {
+    "path": "_conf_schema.json",
+    "design_lines": [
+     "\"description\": \"审核使用的聊天模型\",",
+     "\"description\": \"审核超时（秒）\","
+    ],
+    "urls": []
+   },
+   {
+    "path": "main.py",
+    "design_lines": [
+     "\"\"\"astrbot_plugin_group_join_audit —— 用 AstrBot 的 LLM 自动审核 QQ 入群申请。",
+     "/设置入群审核",
+     "/问题 你的问题",
+     "/关闭入群审核",
+     "/入群审核状态",
+     "收到入群申请时，把申请人的验证信息交给当前聊天模型判断，自动同意 / 拒绝。",
+     "PLUGIN_NAME = \"astrbot_plugin_group_join_audit\"",
+     "\"group_id\",",
+     "alternatives = \"|\".join(",
+     "class GroupJoinAuditPlugin(Star):",
+     "self.store_path = self.data_dir / \"groups.json\"",
+     "self.groups: dict[str, dict[str, Any]] = _safe_json_load(self.store_path)",
+     "\"入群审核插件 %s 已加载，配置：%s，已有群配置：%d 个\",",
+     "len(self.groups),"
+    ],
+    "urls": []
+   },
+   {
+    "path": "metadata.yaml",
+    "design_lines": [
+     "name: astrbot_plugin_group_join_audit",
+     "display_name: 入群审核",
+     "desc: 使用 AstrBot 的 LLM 自动审核 QQ 入群申请。群主/管理员在群里用 /设置入群审核、/问题、/参考答案 配置，申请人验证信息交给模型判断并自动同意或拒绝。",
+     "short_desc: LLM 自动审核入群申请，群里指令即可配置",
+     "repo: https://github.com/xZhongjie/astrbot_plugin_group_join_audit"
+    ],
+    "urls": [
+     "https://github.com/xZhongjie/astrbot_plugin_group_join_audit"
+    ]
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "Hxjjxg/qq_group_join",
+  "url": "https://github.com/Hxjjxg/qq_group_join",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 12,
+  "tree": [
+   ".gitignore",
+   "README.md",
+   "main.py",
+   "qq/__init__.py",
+   "qq/config.py",
+   "qq/group.py",
+   "qq/hashes.py",
+   "qq/login.py",
+   "qq/token_store.py",
+   "requirements.txt",
+   "tests/__init__.py",
+   "tests/test_hashes.py"
+  ],
+  "readme_texts": {
+   "README.md": "# QQ 加群链接工具\n\n独立 CLI 脚本：**扫码登录 QQ 拿 token** + **生成任意群的加群链接**。逻辑从\ntoolbox 项目（`app/lib/QQLogin.php`、`app/lib/QQGroup.php`）原样移植，\n接口、参数、哈希算法、UA/Referer 完全一致。\n\n> 只需要知道群号就能生成加群链接；不允许被搜索的群通过该链接也可直接申请加群。\n\n## 环境\n\n- Python 3.8+（开发验证用 3.13.1）\n- 依赖：`pip install -r requirements.txt`（`requests` + `playwright`）\n- 登录需要本机已安装 **Chrome 或 Edge**（登录时用 Playwright 驱动真实浏览器）。\n  两者都没有时需执行 `playwright install chromium`。\n\n## 使用\n\n```\npython main.py login               # 扫码登录，token 保存到 token.json\npython main.py link  -g <群号>     # 用已保存 token 生成加群链接\npython main.py run   -g <群号>     # 无有效 token 先登录，再生成链接\npython main.py status              # 查看已登录账号\npython main.py logout              # 清除 token.json\n```\n\n示例：\n\n```bash\npython main.py run -g 123456789\n```\n\n`login` 会弹出一个浏览器窗口显示 QQ 官方登录页，用手机 QQ 扫码（或账号密码）确认后自动完成，窗口随后关闭。\n\n## 工作原理\n\n### 1. 扫码登录（`qq/login.py`）—— 真实浏览器方案\n\nQQ 的 `ssl.ptlogin2.qq.com` 对非浏览器 HTTP 客户端做 **TLS 指纹识别**（Python requests / urllib / curl_cffi 都会被 WAF 返回 403，仅 Windows Schannel 的 `curl.exe` 能过）。所以登录不拼 HTTP，直接用 **Playwright 驱动本机 Chrome/Edge** 打开 QQ 官方登录页：\n\n1. 打开 `https://xui.ptlogin2.qq.com/cgi-bin/xlogin?appid=716027609&daid=73&pt_3rd_aid=100384226&s_url=https://qun.qq.com/`\n2. 用户扫码 / 账号密码登录，页面跳转到 `qun.qq.com`\n3. 从浏览器上下文提取所有 `.qq.com` 域 cookie（`skey`、`p_skey`、`uin`、`pt4_token`...）拼成 cookie 串，即\"token\"\n\n### 2. 生成加群链接（`qq/group.py`）—— HTTP 接口\n\n- 从 cookie 正则提取 `skey`（`(?<!_)skey=([^;]+);`，跳过 `p_skey`），用 `get_gtk()` 算 `bkn`\n- `POST https://admin.qun.qq.com/cgi-bin/qun_admin/get_join_link`\n  - Referer：`https://admin.qun.qq.com/create/share/index.html?ptlang=2052&groupUin=<群号>`\n  - 参数：`gc=<群号>&type=1&bkn=<bkn>`\n- 响应 `ec==0` 返回 `url`；`ec==1` 表示 skey 失效，需重新登录\n\n## 目录结构\n\n```\nqq_group_join/\n├── main.py              # CLI 入口：login / link / run / status / logout\n├── requirements.txt     # requests + playwright\n├── qq/\n│   ├── config.py        # 接口常量 / UA / Referer\n│   ├── hashes.py        # get_gtk(bkn) / get_qrtoken\n│   ├── login.py         # 扫码登录（Playwright 真实浏览器）\n│   ├── group.py         # 生成加群链接\n│   └── token_store.py   # token.json 持久化\n└── tests/\n    └── test_hashes.py   # 哈希移植正确性（向量来自 PHP 参考实现）\n```\n\n## 测试\n\n```bash\npython -m unittest tests.test_hashes -v\n```\n\n## 说明\n\n- `token.json` 存的是 QQ 登录 cookie，属敏感信息，已加入 `.gitignore`，注意保管。\n- 若 cookie 过期（`SKEY已失效`），`run` 会自动清除 token 并提示重新登录。\n- `login` 默认等待 180 秒；登录窗口里可随时重新扫码或切换账号。\n"
+  },
+  "snippets": [
+   {
+    "path": ".gitignore",
+    "design_lines": [
+     "# 敏感信息：QQ 登录 cookie，绝对不要提交",
+     "token.json"
+    ],
+    "urls": []
+   },
+   {
+    "path": "main.py",
+    "design_lines": [
+     "\"\"\"QQ 加群链接工具 —— 扫码登录拿 token + 生成加群链接。",
+     "login          扫码登录并保存 token（token.json）",
+     "link -g 群号    用已保存 token 生成加群链接",
+     "run  -g 群号    无有效 token 先登录，再生成加群链接",
+     "status         查看已登录账号信息",
+     "logout         清除已保存的 token",
+     "from qq import token_store",
+     "from qq.group import QQGroup, SKeyExpiredError",
+     "\"\"\"打开浏览器扫码登录，成功后存 token。返回 token dict 或 None。\"\"\"",
+     "token = qq_login()",
+     "print(f\"登录失败：{e}\")",
+     "token[\"saved_at\"] = time.strftime(\"%Y-%m-%d %H:%M:%S\")",
+     "token_store.save_token(token)",
+     "print(f\"登录成功：{token['nickname']}（{token['uin']}）\")"
+    ],
+    "urls": []
+   },
+   {
+    "path": "qq/__init__.py",
+    "design_lines": [
+     "\"\"\"QQ 加群链接工具包。\"\"\""
+    ],
+    "urls": []
+   },
+   {
+    "path": "qq/config.py",
+    "design_lines": [
+     "\"\"\"QQ 接口常量。",
+     "登录走真实浏览器（Playwright 打开 QQ 官方登录页，绕过对 Python HTTP 的",
+     "TLS 指纹拦截）；生成链接走 HTTP 接口。",
+     "# 登录类型：qun（QQ群管理）",
+     "S_URL = \"https://qun.qq.com/\"",
+     "# QQ 官方登录页（扫码 / 账号密码均可），登录成功后跳转到 qun.qq.com",
+     "\"&s_url=https%3A%2F%2Fqun.qq.com%2F&pt_no_auth=0&appid=716027609\"",
+     "\"&pt_3rd_aid=100384226&hide_title_bar=1&low_login=0&qlogin_auto_login=1&no_verifyimg=1\"",
+     "GROUP_UA = (",
+     "GROUP_HEADERS = {",
+     "# 生成加群链接",
+     "GET_JOIN_LINK_URL = \"https://admin.qun.qq.com/cgi-bin/qun_admin/get_join_link\"",
+     "JOIN_LINK_REFERER = (",
+     "\"https://admin.qun.qq.com/create/share/index.html?ptlang=2052&groupUin={groupuin}\""
+    ],
+    "urls": [
+     "https://admin.qun.qq.com/cgi-bin/qun_admin/get_join_link",
+     "https://admin.qun.qq.com/create/share/index.html?ptlang=2052&groupUin={groupuin}",
+     "https://qun.qq.com/",
+     "https://xui.ptlogin2.qq.com/cgi-bin/xlogin?daid=73&target=self"
+    ]
+   },
+   {
+    "path": "qq/group.py",
+    "design_lines": [
+     "\"\"\"QQ 群操作：生成加群链接（从 app/lib/QQGroup.php 移植）。",
+     "登录态 = token（uin + cookie 串），其中 cookie 里的 skey 经 get_gtk() 派生 bkn，",
+     "作为 admin.qun.qq.com 接口的签名参数。",
+     "\"\"\"skey 已失效，需要重新扫码登录。\"\"\"",
+     "class QQGroup:",
+     "def __init__(self, uin: str, cookie: str):",
+     "self.cookie = cookie",
+     "m = re.search(r\"(?<!_)skey=([^;]+);\", cookie)",
+     "raise SKeyExpiredError(\"cookie 中没有 skey，请重新登录\")",
+     "self.gtk = get_gtk(m.group(1))",
+     "def get_join_link(self, groupuin: str) -> str:",
+     "\"\"\"POST get_join_link 接口，返回加群链接 url。",
+     "参数 type=1 表示邀请链接；bkn 由 skey 计算得出。",
+     "**config.GROUP_HEADERS,"
+    ],
+    "urls": []
+   },
+   {
+    "path": "qq/hashes.py",
+    "design_lines": [
+     "\"\"\"QQ 平台哈希算法（从 app/lib/QQLogin.php / app/lib/QQGroup.php 移植）。",
+     "\"\"\"由 skey 计算 gtk(bkn)，用于 qun.qq.com / admin.qun.qq.com 管理接口签名。\"\"\"",
+     "def get_qrtoken(qrsig: str) -> int:",
+     "\"\"\"由 qrsig 计算 ptqrtoken，用于 ptqrlogin 轮询接口。\"\"\""
+    ],
+    "urls": []
+   },
+   {
+    "path": "qq/login.py",
+    "design_lines": [
+     "\"\"\"QQ 扫码登录 —— 用真实浏览器（Playwright + 本机 Chrome/Edge）完成。",
+     "（返回 403，被 APISIX 网关拦截），而真实浏览器指纹不会被拦。因此登录改为：",
+     "启动本机浏览器打开 QQ 官方登录页，用户扫码成功后，从浏览器上下文里提取",
+     "全量 cookie（即\"token\"）。",
+     "\"\"\"登录过程中的业务错误。\"\"\"",
+     "\"\"\"登录成功标志：出现 .qq.com 域上的 skey cookie。\"\"\"",
+     "for c in context.cookies()",
+     "def _cookie_str(context) -> str:",
+     "\"\"\"把浏览器上下文里所有 .qq.com 域的 cookie 拼成请求头字符串。\"\"\"",
+     "cookies = context.cookies()",
+     "qq = [c for c in cookies if c[\"domain\"] == \"qq.com\" or c[\"domain\"].endswith(\".qq.com\")]",
+     "return \"; \".join(f\"{c['name']}={c['value']}\" for c in qq)",
+     "for c in context.cookies():",
+     "digits = \"\".join(ch for ch in c[\"value\"] if ch.isdigit())"
+    ],
+    "urls": [
+     "https://qun.qq.com/",
+     "https://users.qzone.qq.com/fcg-bin/cgi_get_portrait.fcg?uins={uin}"
+    ]
+   },
+   {
+    "path": "qq/token_store.py",
+    "design_lines": [
+     "\"\"\"token（QQ 登录态）的本地持久化。",
+     "token.json 里保存的是 QQ 登录 cookie，属于敏感信息，请勿提交到版本库。",
+     "TOKEN_FILE = os.path.join(",
+     "os.path.dirname(os.path.dirname(os.path.abspath(__file__))), \"token.json\"",
+     "def save_token(data: dict) -> None:",
+     "with open(TOKEN_FILE, \"w\", encoding=\"utf-8\") as f:",
+     "def load_token():",
+     "if not os.path.exists(TOKEN_FILE):",
+     "with open(TOKEN_FILE, \"r\", encoding=\"utf-8\") as f:",
+     "def clear_token() -> bool:",
+     "if os.path.exists(TOKEN_FILE):",
+     "os.remove(TOKEN_FILE)"
+    ],
+    "urls": []
+   },
+   {
+    "path": "tests/test_hashes.py",
+    "design_lines": [
+     "参考向量由本机 php -r 运行 app/lib/QQLogin.php / app/lib/QQGroup.php 同款算法生成：",
+     "from qq.hashes import get_gtk, get_qrtoken",
+     "# (输入, get_gtk 期望值, get_qrtoken 期望值)",
+     "def test_get_qrtoken(self):",
+     "for s, _, token in VECTORS:",
+     "self.assertEqual(get_qrtoken(s), token, f\"get_qrtoken({s!r})\")"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "Hxjjxg/qq_group_join_extension",
+  "url": "https://github.com/Hxjjxg/qq_group_join_extension",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 10,
+  "tree": [
+   ".gitignore",
+   "README.md",
+   "icons/icon128.png",
+   "icons/icon16.png",
+   "icons/icon48.png",
+   "manifest.json",
+   "src/background.js",
+   "src/popup.css",
+   "src/popup.html",
+   "src/popup.js"
+  ],
+  "readme_texts": {
+   "README.md": "# QQ 加群链接生成器（浏览器扩展）\n\n只需知道群号，就能生成任意 QQ 群的加群链接。以 **qun.qq.com** 为目标，\n复用浏览器里已登录的 qun 会话，**无需每次扫码**。\n\n> 不允许被搜索的群通过该链接也可直接申请加群。\n\n## 安装\n\n1. 打开 Chrome（或 Edge），访问 `chrome://extensions`（Edge 用 `edge://extensions`）\n2. 右上角打开**开发者模式**\n3. 点**加载已解压的扩展程序**，选择本目录 `F:\\qq_group_join_extension`\n4. 工具栏出现「QQ 加群链接生成器」图标\n\n## 使用\n\n1. 点击扩展图标，弹出面板会显示当前登录账号和 **qun 会话**状态\n2. **首次使用**：如果显示「qun 会话：未登录」，点「生成加群链接」，扩展会自动打开\n   `qun.qq.com`，在那里登录一次（浏览器已有 QQ 登录态时通常是\"快速登录\"一键确认），\n   然后回到弹窗再点一次「生成」\n3. 之后只要 qun 会话没失效，每次都是免扫码：输入群号 → 生成 → 复制/打开\n\n## 工作原理\n\n- **读取会话**：用 `chrome.cookies` 读取 `.qq.com` 的 `skey`/`uin` 与 `.qun.qq.com` 的\n  `p_skey`（qun 会话标志）\n- **签名**：`skey` 经 QQ 哈希算法算出 `bkn`（与 toolbox `app/lib/QQGroup.php` 同款，已与\n  PHP 参考向量核对一致）\n- **生成**：POST `https://admin.qun.qq.com/cgi-bin/qun_admin/get_join_link`，\n  参数 `gc=<群号>&type=1&bkn=<bkn>`，携带会话 cookie 与 Referer，`ec=0` 即返回加群链接\n\n### 为什么必须登录 qun.qq.com（而不是 qzone）\n\nqzone（daid=5）与 qun（daid=73）是**两套独立会话**，`p_skey` 域不同、互不通用。\n`admin.qun.qq.com` 必须要有 `.qun.qq.com` 的 `p_skey`，否则返回 `ec=10111`。\n所以扩展直接以 qun.qq.com 为目标，一次性登录后复用其会话。\n\n## 目录结构\n\n```\nqq_group_join_extension/\n├── manifest.json       # Manifest V3\n├── src/\n│   ├── background.js   # cookie 读取 / bkn / 调接口\n│   ├── popup.html      # 弹窗界面\n│   ├── popup.css\n│   └── popup.js\n└── icons/              # 16/48/128\n```\n\n## 隐私说明\n\n- 所有 cookie 只在本机浏览器内读取，仅发送给 `admin.qun.qq.com`（生成链接所需），\n  不上传任何服务器\n- 扩展不存储 token / 不采集数据\n"
+  },
+  "snippets": [
+   {
+    "path": "manifest.json",
+    "design_lines": [
+     "\"name\": \"QQ 加群链接生成器\",",
+     "\"description\": \"读取 qun.qq.com 已登录会话，只需群号即可生成任意群加群链接，免每次扫码\",",
+     "\"permissions\": [\"cookies\", \"clipboardWrite\"],",
+     "\"default_title\": \"QQ 加群链接生成器\","
+    ],
+    "urls": [
+     "http://*.qq.com/*",
+     "http://qq.com/*",
+     "https://*.qq.com/*",
+     "https://qq.com/*"
+    ]
+   },
+   {
+    "path": "src/background.js",
+    "design_lines": [
+     "// QQ 加群链接生成器 —— 以 qun.qq.com 为目标。",
+     "// 读取 qun 会话（.qun.qq.com 的 p_skey + .qq.com 的 skey/uin），计算 bkn，",
+     "// 调用 admin.qun.qq.com 生成加群链接。没有 qun 会话时打开 qun.qq.com 让用户登录。",
+     "// 从 app/lib/QQGroup.php::getGTK 移植：skey -> bkn",
+     "function buildCookieString(cookies) {",
+     "return cookies",
+     ".join('; ');",
+     "async function collectCookies() {",
+     "const all = await chrome.cookies.getAll({});",
+     "function getUin(cookies) {",
+     "const c = cookies.find((c) => c.name === 'uin');",
+     "function extractSkey(cookieStr) {",
+     "const m = cookieStr.match(/(?<!_)skey=([^;]+);/);",
+     "// qun 会话标志：存在 .qun.qq.com 域的 p_skey"
+    ],
+    "urls": [
+     "https://admin.qun.qq.com/cgi-bin/qun_admin/get_join_link",
+     "https://admin.qun.qq.com/create/share/index.html?ptlang=2052&groupUin=${groupid}",
+     "https://qun.qq.com/"
+    ]
+   },
+   {
+    "path": "src/popup.html",
+    "design_lines": [
+     "<h1>QQ 加群链接</h1>",
+     "<div id=\"account\" class=\"account dim\">检测登录状态...</div>",
+     "<label for=\"groupid\">QQ 群号</label>",
+     "<input id=\"groupid\" type=\"text\" inputmode=\"numeric\" placeholder=\"请输入群号\" autocomplete=\"off\" />",
+     "<button id=\"btn\" class=\"btn-primary\">生成加群链接</button>",
+     "<div class=\"result-label\">加群链接</div>"
+    ],
+    "urls": []
+   },
+   {
+    "path": "src/popup.js",
+    "design_lines": [
+     "// 弹窗交互：登录状态 + 群号输入 + 生成 + 复制/打开",
+     "el.textContent = '未检测到 QQ 登录';",
+     "el.textContent = `已登录 ${s.uin} ｜ qun 会话 ${s.qunLoggedIn ? '✅ 已就绪' : '⚠️ 未登录'}`;",
+     "const groupid = $('groupid').value.trim();",
+     "if (!/^\\d+$/.test(groupid)) {",
+     "showMsg('群号必须是纯数字', 'err');",
+     "r = await send({ type: 'generate', groupid });",
+     "showMsg('与后台通信失败：' + e, 'err');",
+     "showMsg('已在新标签页打开 qun.qq.com。请在那里登录（或确认已登录），然后回到这里再点一次「生成」', 'warn');",
+     "$('groupid').addEventListener('keydown', (e) => {"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite",
+  "url": "https://github.com/zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 10,
+  "tree": [
+   ".gitignore",
+   "CHANGELOG.md",
+   "LICENSE",
+   "README.md",
+   "TECH_SPEC.md",
+   "_conf_schema.json",
+   "logo.png",
+   "main.py",
+   "metadata.yaml",
+   "test_auto_join_group_invite.py"
+  ],
+  "readme_texts": {
+   "README.md": "<div align=\"center\">\n\n<img src=\"logo.png\" width=\"116\" height=\"116\" alt=\"邀我我就进 Logo\" />\n\n# 🚪 邀我我就进 (`astrbot_plugin_auto_join_group_invite`)\n\n**主人拉群秒通过，路人拉群先拦截：零 LLM 工具占用的 QQ 双通道自动进群守门员**\n\n[![Version](https://img.shields.io/badge/version-v1.1.0-3b82f6?style=flat-square)](#)\n[![AstrBot](https://img.shields.io/badge/AstrBot-%3E%3D4.0.0-10b981?style=flat-square)](https://github.com/AstrBotDevs/AstrBot)\n[![Platform](https://img.shields.io/badge/Platform-OneBot%20v11%20%2F%20NapCat-8b5cf6?style=flat-square)](#)\n[![LLM Tools](https://img.shields.io/badge/LLM%20Tools-0%20占用-f59e0b?style=flat-square)](#双通道工作流)\n[![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](LICENSE)\n\n</div>\n\n---\n\n## 为什么要做「邀我我就进」？\n\n养一只 QQ 机器人，最常遇到的尴尬瞬间之一就是：\n1. 你在手机 QQ 里顺手把机器人拉进新群，结果机器人呆呆地卡在「等待对方同意」——你还得专门切回电脑/协议端手动点同意；\n2. 有些时候 NTQQ 客户端只给机器人发了一张私聊「邀请你加入群聊」Ark 卡片，却迟迟没推实时 `request.group.invite` 事件；\n3. 更头疼的是：如果把进群审批做成“所有人来者不拒”，路人随便一拉就能把机器人拖进广告群或风控高危群！\n\n**「邀我我就进」**把这件事做到极致安静与克制——**0 个 LLM 工具占用**（完全不吃主模型的上下文 Token 与 KV Cache），管理员拉群自动秒过，非管理员拉群自动拦截并私聊通知主人一键放行。\n\n---\n\n## 双通道工作流\n\n```mermaid\nflowchart LR\n    A[\"QQ 进群邀请\"] --> B{\"通道 1: 实时 request.group.invite\"}\n    A --> C{\"通道 2: 私聊结构化 Ark 卡片\"}\n    B --> D{\"邀请人 ∈ 管理员白名单?\"}\n    C --> E[\"严格校验 JSON/Ark 段 + 纯数字群号<br/>(0ms 脱钩后台延迟兜底)\"]\n    E --> F[\"get_group_system_msg 精确匹配群号\"]\n    D -- 是 --> G[\"加锁幂等去重 + set_group_add_request(approve=True)\"]\n    F --> G\n    G --> H[\"私聊回执管理员 + 哈希去重持久化\"]\n    D -- 否 --> I[\"绝不自动通过 → 私聊告警主人附 /同意进群 flag\"]\n```\n\n### 传统人工审批 vs 🚪 邀我我就进\n\n| 场景 | 传统方式 | 🚪 邀我我就进 v1.1.0 |\n| :--- | :--- | :--- |\n| **管理员拉群** | 切回协议端/手机手动点同意 | **实时事件秒过**，并私聊发一条轻回执 |\n| **偶发丢事件只收到邀请卡片** | 石沉大海，机器人进不去 | **私聊结构化 Ark 卡片 0ms 后台兜底**，精确匹配目标群号自动补通过 |\n| **管理员正常私聊提“拉群”** | — | **只认结构化卡片 + 明确群号**，绝不误触发、绝不吞掉正常聊天 |\n| **非管理员拉群** | 全自动放行容易被拖进垃圾群 | **自动拦截不放行**，私聊告警主人并附一键 `/同意进群 <flag>` |\n| **主模型 Token 开销** | 挂工具会永久占前缀 Token | **0 LLM Tools 占用**，对主对话 KV Cache 零干扰 |\n\n---\n\n## 运维指令速查（仅管理员）\n\n| 指令 | 说明 |\n| :--- | :--- |\n| `/查进群邀请` | 实时拉取 NapCat `get_group_system_msg`，列出所有未处理的进群邀请与 `flag` |\n| `/同意进群 <flag>` | 手动放行指定 `flag` 的非管理员进群邀请 |\n\n---\n\n## 配置项速查\n\n| 字段 | 说明 | 默认值 |\n| :--- | :--- | :---: |\n| `enabled` | 插件总开关 | `true` |\n| `extra_inviter_qqs` | 除 AstrBot `admins_id` 外额外信任的邀群 QQ 号（逗号分隔） | `\"\"` |\n| `notify_inviter_on_approve` | 自动通过后给发起邀请的管理员发一条私聊确认回执 | `true` |\n| `notify_owner_on_non_admin_invite` | 拦截非管理员邀群时私聊告警首位管理员 | `true` |\n| `handle_private_invite_card_fallback` | 开启管理员私聊结构化群邀请卡片异步兜底通道 | `true` |\n| `stop_event_on_invite_card` | 拦截已确认的邀请卡片 JSON，避免主模型把它当普通聊天回复 | `true` |\n\n---\n\n## 安全与隐私边界\n\n- **严格信任白名单**：仅 `admins_id` 与 `extra_inviter_qqs` 可触发自动同意，非管理员零自动放行。\n- **拒绝纯文本伪造与批量误批**：兜底通道只解析 `json`/`xml`/`ark` 结构化卡片并严格校验纯数字群号；提不出明确群号时**绝不批量同意历史邀请、绝不吞掉正常私聊**。\n- **双通道防竞态与零明文落盘**：实时通道与后台兜底共享异步互斥锁防重复审批，持久化去重文件 `handled_invites.json` 仅存 SHA-256 哈希，磁盘零明文 QQ 号或群号。\n"
+  },
+  "snippets": [
+   {
+    "path": "CHANGELOG.md",
+    "design_lines": [
+     "- 首个稳定版本：支持 `request.group.invite` 实时自动通过与管理员私聊邀请卡片双通道兜底。",
+     "- 新增非管理员邀请拦截与主人私聊告警、`/查进群邀请` 及 `/同意进群 <flag>` 指令（零 LLM 工具占用）。"
+    ],
+    "urls": []
+   },
+   {
+    "path": "TECH_SPEC.md",
+    "design_lines": [
+     "# TECH_SPEC — `astrbot_plugin_auto_join_group_invite`（邀我我就进）",
+     "- **核心定位**：面向 QQ（OneBot v11 / NapCat）的零 LLM 工具占用管理员进群邀请双通道自动审批器（实时 `request.group.invite` + 私聊结构化 Ark 邀请卡片异步兜底）。",
+     "- **Non-Goals**：不做非 QQ/非 OneBot 11 跨平台适配；永不自动同意非管理员进群邀请；不通过纯文本或模糊关键词猜测目标群号，绝不在缺少明确群号时批量审批历史邀请。",
+     "## 2. 对外工具、命令与 Hook 契约",
+     "- **事件 Hook**：`@filter.event_message_type(ALL, priority=950)` `on_group_invite_or_private_card`",
+     "- 通道 1（实时）：处理 `post_type == \"request\"` 且 `request_type == \"group\"`、`sub_type == \"invite\"`；",
+     "- 通道 2（异步兜底）：处理管理员私聊中的结构化 `json`/`xml`/`ark`/`lightapp` 进群邀请卡片，同步决定 `stop_event()` 后将延迟 `get_group_system_msg` 查表审批投递至后台任务（入站 **0ms 阻塞**）。",
+     "- **管理员运维指令**：`/查进群邀请`、`/同意进群 <flag>`。",
+     "1. **严格信任白名单**：仅自动放行 AstrBot `admins_id` ∪ `extra_inviter_qqs`；非管理员邀请绝不自动通过，仅可选私聊告警首位管理员（附 `/同意进群 <flag>`）。",
+     "- `_extract_invite_card_group_id()` 仅解析结构化卡片段（`json`/`xml`/`ark`/`lightapp`），**彻底排除 `message_str` 与 `Plain`/`text` 纯文本段**；",
+     "- 群号正则严格排除个人 `\"uin\"` 字段，仅匹配明确群号键（`group_id`/`groupCode`/`group_code`/`groupUin`/`gc`）；",
+     "- 提取不到明确纯数字 `target_group_id` 时，**绝不批量审批、绝不调用 `stop_event()`**，完整保护管理员正常私聊体验。",
+     "- `self._approve_lock = asyncio.Lock()` 保护查重、占位与 `set_group_add_request(flag, sub_type=\"invite\", approve=True)`，按 `flag` 与 `(inviter_qq, group_id)` 双重判重，根治实时通道与兜底通道竞态双同意；",
+     "- 全部后台兜底任务纳入 `self._bg_tasks`，`terminate()` 优雅取消并等待退出。"
+    ],
+    "urls": []
+   },
+   {
+    "path": "_conf_schema.json",
+    "design_lines": [
+     "\"description\": \"【总闸】自动同意管理员进群邀请\",",
+     "\"hint\": \"零 LLM 工具占用：管理员拉群自动秒过，非管理员邀请自动拦截。\",",
+     "\"description\": \"【通知】进群后私聊回执邀请人\",",
+     "\"hint\": \"自动通过进群邀请后，给发起邀请的管理员发一条简明确认消息。\",",
+     "\"hint\": \"拦截非管理员邀请，并私聊通知首位管理员（附一键 /同意进群 命令）。\",",
+     "\"description\": \"【兜底】监听管理员私聊群邀请卡片\",",
+     "\"hint\": \"收不到实时 request.group.invite 时，通过私聊邀请卡片自动查询系统消息兜底通过。\",",
+     "\"description\": \"【兜底】拦截已处理的邀请卡片文本\",",
+     "\"hint\": \"避免主模型把已处理的群邀请 JSON 卡片误当普通聊天去回复。\","
+    ],
+    "urls": []
+   },
+   {
+    "path": "main.py",
+    "design_lines": [
+     "PLUGIN_NAME = \"astrbot_plugin_auto_join_group_invite\"",
+     "\"邀请你加入群聊\",",
+     "\"邀请你加入群\",",
+     "\"group_invite\",",
+     "\"join_group\",",
+     "# Strictly match group-id keys only; NEVER match personal \"uin\" to avoid false extraction.",
+     "_GROUP_ID_PATTERNS = (",
+     "re.compile(r'\"(?:group_?id|groupCode|group_code|groupUin|gc)\"\\s*:\\s*\"?(\\d{5,13})\"?', re.IGNORECASE),",
+     "re.compile(r\"groupCode=(\\d{5,13})\", re.IGNORECASE),",
+     "re.compile(r\"group_code=(\\d{5,13})\", re.IGNORECASE),",
+     "def _extract_invite_card_group_id(event: Any) -> tuple[bool, str]:",
+     "\"\"\"检测私聊消息中是否包含结构化 QQ 群邀请 JSON/Ark/XML 卡片，并严格提取目标群号。",
+     "joined = \"\\n\".join(card_payloads)",
+     "lowered = joined.lower()"
+    ],
+    "urls": []
+   },
+   {
+    "path": "metadata.yaml",
+    "design_lines": [
+     "name: astrbot_plugin_auto_join_group_invite",
+     "desc: 自动同意管理员发起的 QQ 进群邀请（支持实时 request.group.invite 事件 + 管理员私聊结构化邀请卡片双通道兜底，零 LLM 工具占用）。",
+     "repo: \"https://github.com/zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite\"",
+     "- group"
+    ],
+    "urls": [
+     "https://github.com/zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite"
+    ]
+   },
+   {
+    "path": "test_auto_join_group_invite.py",
+    "design_lines": [
+     "from astrbot_plugin_auto_join_group_invite.main import (  # noqa: E402",
+     "AutoJoinGroupInvitePlugin,",
+     "self.sys_msg = sys_msg or {\"InvitedRequest\": [], \"invited_requests\": [], \"join_requests\": []}",
+     "if action == \"set_group_add_request\" and self.approve_delay > 0:",
+     "if action == \"get_group_system_msg\":",
+     "class TestAutoJoinGroupInvite(unittest.TestCase):",
+     "plug = AutoJoinGroupInvitePlugin(_FakeCtx([ADMIN_QQ], bot=bot), data_dir=Path(tmp))",
+     "\"request_type\": \"group\",",
+     "\"group_id\": 888999,",
+     "await plug.on_group_invite_or_private_card(ev)",
+     "approve_calls = [(a, kw) for a, kw in bot.calls if a == \"set_group_add_request\"]",
+     "await plug.on_group_invite_or_private_card(ev)",
+     "self.assertEqual(len([a for a, _ in bot.calls if a == \"set_group_add_request\"]), 1)",
+     "# Persisted dedupe file must contain ZERO plaintext QQ/group IDs and survive restart"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "keaikeai1234567/qq-group-join-leave-manager",
+  "url": "https://github.com/keaikeai1234567/qq-group-join-leave-manager",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 6,
+  "tree": [
+   "LICENSE",
+   "README.md",
+   "config/入退群管家.json",
+   "desc.txt",
+   "info.prop",
+   "main.java"
+  ],
+  "readme_texts": {
+   "README.md": "# 入退群管家\n作者 薯条猫\n```\n入退群管家\n\n功能：\n1. 在群聊内打开脚本菜单，点击\"入退群管家开关\"一键开启或关闭本群功能。\n2. 成员入群时自动发送欢迎语（支持变量：{nick}昵称 {uin}QQ号 {count}群人数 {time}时间）。\n3. 成员退群时自动发送欢送语。\n4. 群内发送\"设置欢迎语 你的欢迎语\"自定义欢迎语。\n5. 群内发送\"设置欢送语 你的欢送语\"自定义欢送语。\n6. 群内发送\"入退群记录\"查看最近10条入退群记录。\n7. 菜单点击\"查看入退群记录\"查看入退群统计数据。\n\n规则：\n- 每个群独立开关、独立欢迎/欢送语。\n- 入群欢迎语使用 [atUin=] 格式艾特新成员。\n- 自动记录所有入退群历史，支持查询。\n- 入群/退群分别计数统计。\n\n```\n\n## 许可证\n\nMIT License\n"
+  },
+  "snippets": [
+   {
+    "path": "desc.txt",
+    "design_lines": [
+     "2. 成员入群时自动发送欢迎语（支持变量：{nick}昵称 {uin}QQ号 {count}群人数 {time}时间）。",
+     "- 入群欢迎语使用 [atUin=] 格式艾特新成员。",
+     "- 入群/退群分别计数统计。"
+    ],
+    "urls": []
+   },
+   {
+    "path": "main.java",
+    "design_lines": [
+     "// 功能：监听成员入群/退群事件，自动发送欢迎/欢送消息，记录入退群历史",
+     "// 基于官方API：joinGroup/quitGroup回调 + sendMsg + 数据存储 + getMemberInfo",
+     "public String 替换变量(String template, String nick, String uin, String groupUin) {",
+     "result = result.replace(\"{group}\", groupUin != null ? groupUin : \"\");",
+     "List<MemberInfo> members = getGroupMemberList(groupUin);",
+     "public String 获取昵称(String groupUin, String userUin) {",
+     "MemberInfo info = getMemberInfo(groupUin, userUin);",
+     "public void 记录历史(String groupUin, String userUin, String nick, int type) {",
+     "// type: 1=入群, 2=退群",
+     "long count = getLong(\"入退群管家\", \"记录数_\" + groupUin, 0);",
+     "putLong(\"入退群管家\", \"记录数_\" + groupUin, count);",
+     "String action = (type == 1) ? \"入群\" : \"退群\";",
+     "putString(\"入退群管家\", \"记录_\" + groupUin + \"_\" + count, record);",
+     "// 更新入群/退群总数"
+    ],
+    "urls": []
+   }
+  ],
+  "status": "deep_extracted"
+ },
+ {
+  "repo": "LinYiOWO/QQ_group_join",
+  "url": "https://github.com/LinYiOWO/QQ_group_join",
+  "github": {
+   "description": null,
+   "stargazers_count": null,
+   "pushed_at": null,
+   "created_at": null,
+   "language": null,
+   "archived": null,
+   "topics": null
+  },
+  "clone_rc": 0,
+  "file_count": 1,
+  "tree": [
+   "index.html"
+  ],
+  "readme_texts": {},
+  "snippets": [
+   {
+    "path": "index.html",
+    "design_lines": [
+     ".group-name {"
+    ],
+    "urls": [
+     "http://www.w3.org/2000/svg",
+     "https://pub.idqqimg.com/qqmobile/qqapi.js?_bid=152"
+    ]
+   }
+  ],
+  "status": "deep_extracted"
+ }
+]
