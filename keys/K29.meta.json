@@ -1,0 +1,21 @@
+{
+  "key_id": "K29",
+  "generation": 1,
+  "salt": "95abd70d2fef6d2d8ff0999f8881bf88",
+  "owner_name": "wxxl",
+  "owner_uid": "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6",
+  "base_fp": "b10ebd60dc99",
+  "server_repo": "lixinyu-husn/cloud-open-11",
+  "envelope": "keys/K29-gen1.enc",
+  "cron": "28 */2 * * *",
+  "concurrency_group": "eternal-K29",
+  "triad_group": "T10",
+  "triad_role": "B",
+  "peers": [
+    "K28",
+    "K30",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
