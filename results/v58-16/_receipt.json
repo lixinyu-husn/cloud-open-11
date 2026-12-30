@@ -1,0 +1,27 @@
+{
+  "id": "v58-16",
+  "status": "ok",
+  "started_at": "2026-12-30T11:29:50+00:00",
+  "finished_at": "2026-12-30T11:30:07+00:00",
+  "duration_sec": 17.16,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "CC_SHARD.jsonl.gz",
+      "bytes": 79374597
+    },
+    {
+      "path": "job.py",
+      "bytes": 1277
+    }
+  ],
+  "stdout_tail": "SHARD_DONE CC-MAIN-2025-33 973410\n",
+  "exit_code": 0
+}
