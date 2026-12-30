@@ -1,0 +1,23 @@
+{
+  "id": "v52-25",
+  "status": "failed",
+  "started_at": "2026-12-30T03:31:23+00:00",
+  "finished_at": "2026-12-30T03:31:23+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 11041
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-11/cloud-open-11/results/v52-25/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"media_musicbrainz\", \"category\": \"text\", \"base\": \"https://musicbrainz.org/ws/2/release/?query={q}&fmt=json&limit=100&offset={off}\", \"kind\": \"json_path\", \"path\": \"releases\", \"regex\": {\"id\": \"id\", \"title\": \"title\", \"summary\": \"status\", \"url\": \"id\"}, \"fields\": {}, \"queries\": [\"artificial intelligence\", \"machine learning\", \"open source\", \"climate change\", \"quantum computing\", \"biotechnology\"], \"pages\": 2, \"cloud\": true, \"bot\": true, \"prefix\": \"\", \"opts\": {}, \"note\": \"\"}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                    ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
